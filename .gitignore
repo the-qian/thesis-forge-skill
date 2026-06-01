@@ -1,0 +1,20 @@
+# 生成的项目源码（后端为主体在根目录）
+sql/
+src/
+frontend/
+thesis/
+pom.xml
+build.gradle
+
+# 敏感配置
+config/api.yaml.local
+
+# IDE / 工具配置
+.idea/
+.claude/
+
+# Python 缓存
+__pycache__/
+
+# 依赖
+node_modules/
