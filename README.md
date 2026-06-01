@@ -69,3 +69,7 @@ Claude Code Skill，用于自动生成计算机专业毕业设计的完整源码
 - 代码与论文必须自洽：论文中引用的表名、接口、代码片段须与源码一致
 - 技术栈自动推断：管理系统用 Spring Boot + Vue，电商类加 Redis，数据分析用 Python + ECharts
 - 功能模块和数据库表均不少于 6 个
+
+## License
+
+[MIT](LICENSE)
