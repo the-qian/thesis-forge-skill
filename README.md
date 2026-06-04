@@ -52,7 +52,7 @@ AI 将自动完成源码生成、论文撰写、图片生成及 Word 导出全�
 │   ├── generate_image.py       # 生图 CLI
 │   └── merge_thesis.sh         # 论文合并 + Pandoc 转 Word
 ├── sql/                        # 【生成】数据库初始化脚本
-├── backend/                    # 【生成】后端源码
+├── src/                        # 【生成】后端源码
 ├── frontend/                   # 【生成】前端源码
 └── thesis/                     # 【生成】论文章节 + 图片 + 最终文档
 ```
