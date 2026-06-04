@@ -18,26 +18,25 @@ Claude Code Skill，用于自动生成计算机专业毕业设计的完整源码
 阶段四：合并转 Word      →  bash scripts/merge_thesis.sh
 ```
 
+## 安装
+
+```bash
+claude skills add thesis-forge https://github.com/the-qian/thesis-forge-skill
+```
+
 ## 快速开始
 
-1. 填写课题参数 `config/project.yaml`：
-   ```yaml
-   topic: "实验室设备管理系统"
-   tech_stack: ""
-   modules: ""
-   ```
-   技术栈和功能模块留空时，AI 会根据课题自动推断。
+安装完成后，在 Claude Code 中直接输入：
 
-2. 在 Claude Code 中触发 Skill，按提示完成阶段一和阶段二。
+```
+帮我完成毕业设计及论文
 
-3. 论文完成后运行生图和合并脚本：
-   ```bash
-   # 生成论文所需全部图片
-   python scripts/generate_image.py --batch
+课题：《基于SpringBoot的人事管理系统的设计与实现》
 
-   # 合并章节并转为 Word
-   bash scripts/merge_thesis.sh
-   ```
+论文：中文字数8000–10000字，完整8章结构（摘要、绪论、相关技术、需求分析、系统设计、系统实现、系统测试、总结与展望、致谢、参考文献10篇以上）
+```
+
+AI 将自动完成源码生成、论文撰写、图片生成及 Word 导出全流程。
 
 ## 项目结构
 
@@ -53,7 +52,7 @@ Claude Code Skill，用于自动生成计算机专业毕业设计的完整源码
 │   ├── generate_image.py       # 生图 CLI
 │   └── merge_thesis.sh         # 论文合并 + Pandoc 转 Word
 ├── sql/                        # 【生成】数据库初始化脚本
-├── src/                        # 【生成】后端源码
+├── backend/                    # 【生成】后端源码
 ├── frontend/                   # 【生成】前端源码
 └── thesis/                     # 【生成】论文章节 + 图片 + 最终文档
 ```
